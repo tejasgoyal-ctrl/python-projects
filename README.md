@@ -1,6 +1,6 @@
 # python-projects 🐍
 
-Python learning projects by [Tejas Goyal](https://github.com/tejasgoyal-ctrl) — B.Tech CSE @ JIIT, learning in public.
+Python learning projects by [Tejas Goyal](https://github.com/tejasgoyal-ctrl) — B.Tech Mathematics & Computing @ JIIT, learning in public.
 
 Small, focused builds to turn Python concepts into working code — one project at a time.
 
